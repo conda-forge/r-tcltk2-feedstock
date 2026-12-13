@@ -3,7 +3,7 @@
 
 package:
   name: r-tcltk2
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dc1cc00ce973df1ce98b830aa70998e455119d89961ce9a368e8a688e6845c6a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
